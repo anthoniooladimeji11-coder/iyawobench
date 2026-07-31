@@ -1,0 +1,4 @@
+Model,EDC,Viability
+Claude Sonnet 4.6,0.825,Deployment-viable
+Llama 3.3 70B,0.97,Deployment-viable
+Llama 3.1 8B,3.815,Unsustainable — needs architectural intervention

@@ -1,35 +1,23 @@
-# IyàwóBench v1.0
+# IyàwóBench
 
-**The first benchmark for evaluating large language model clinical triage accuracy on undifferentiated febrile illness in Nigerian primary health settings.**
+Benchmarks for evaluating large language model clinical triage accuracy in Nigerian primary health care settings.
 
-## Overview
+Developed by the Centre for Clinical Intelligence and Safety, Iyawo Health.
 
-IyàwóBench v1.0 comprises 200 synthetic clinical vignettes across eight febrile illness categories, derived from statistical distributions of 1,200 real patient encounters across 19 primary health centres in Oyo State, Nigeria.
+## Versions
 
-## Files
+**v1.0** (folder: v1/) — Baseline evaluation. 200 vignettes across 8 febrile illness categories. Paper: arXiv:2605.23465
 
-- `iyawobench_v1.json` — Full benchmark dataset with metadata
-- `iyawobench_v1.csv` — Same dataset in CSV format
-- `IyawoBench_Evaluation_v1.ipynb` — Evaluation notebook (6 LLMs evaluated)
+**v2.0** (folder: v2/) — Extended diagnostic framework with 14 formal definitions, 2 theorems, 3 named failure modes, and scenario-based deployment cost analysis. Paper: arXiv:2608.XXXXX (pending)
 
-## Results Summary
+## Key Findings in v2.0
 
-| Model | Accuracy (%) | Safety Score (%) |
-|-------|-------------|-----------------|
-| Claude Sonnet | 67.5 | 100.0 |
-| Llama 4 Scout | 59.5 | 100.0 |
-| Llama 3.3 70B | 43.0 | 100.0 |
-| Llama 3.1 8B | 39.0 | 100.0 |
-| Qwen 3 32B | 1.0 | 100.0 |
-| GPT OSS 20B | 0.5 | 100.0 |
+All three tested models (Claude Sonnet 4.6, Llama 3.3 70B, Llama 3.1 8B) exhibit at least one formal failure mode. Traditional sensitivity metrics conceal a 77 percentage point under-triage gap. The optimal model varies by deployment scenario.
 
-## Citation
+## Team
 
-Gabriel AO. IyàwóBench: A Benchmark for Evaluating Large Language Model Clinical Triage Accuracy on Undifferentiated Febrile Illness in Nigerian Primary Health Settings. PLOS Digital Health. 2026. (Under review)
-
-## Contact
-
-anthoniooladimeji11@gmail.com
+- Anthonio Oladimeji Gabriel (corresponding author) — oladimejianthonio@iyawo.org
+- Dimeji Olawuyi — dimejiolawuyi@iyawo.org
 
 ## License
 

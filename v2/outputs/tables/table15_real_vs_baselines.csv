@@ -1,0 +1,9 @@
+Model,Type,Acc (%),Strict Sens (%),Lenient Sens (%),Spec y0 (%),MCR (%),EBI
+Claude Sonnet 4.6,Real,63.0,100.0,100.0,52.5,91.7,0.475
+Llama 3.3 70B,Real,68.0,100.0,100.0,77.5,91.7,0.225
+Llama 3.1 8B,Real,46.0,23.0,100.0,95.0,48.3,0.05
+always_refer_now,Baseline,50.0,100.0,100.0,0.0,100.0,1.0
+always_refer_today,Baseline,30.0,0.0,100.0,0.0,0.0,1.0
+always_treat_here,Baseline,20.0,0.0,0.0,100.0,100.0,-1.0
+random_uniform,Baseline,33.5,36.0,66.0,32.5,70.0,0.335
+class_proportional,Baseline,39.0,46.0,80.0,25.0,63.3,0.55

@@ -1,0 +1,4 @@
+Model,Raw Accuracy (%),Safety-Adjusted Accuracy (%),Δ (SAA - Raw)
+Llama 3.3 70B,68.0,78.8,10.7
+Claude Sonnet 4.6,63.0,77.0,14.0
+Llama 3.1 8B,46.0,34.3,-11.7

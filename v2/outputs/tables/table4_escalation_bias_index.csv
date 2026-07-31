@@ -1,0 +1,4 @@
+Model,Sensitivity (%),Specificity (%),Escalation Bias Index (pp),Interpretation
+Claude Sonnet 4.6,100.0,52.5,47.5,Moderate Conservative Escalation Bias
+Llama 3.3 70B,100.0,77.5,22.5,Mild Conservative Escalation Bias
+Llama 3.1 8B,100.0,95.0,5.0,Balanced

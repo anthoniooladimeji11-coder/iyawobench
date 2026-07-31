@@ -1,0 +1,4 @@
+Model,N (TREAT_HERE cases),Correctly Kept,Over-Escalated,Specificity (%),95% CI
+Claude Sonnet 4.6,40,21,19,52.5,37.5-67.1
+Llama 3.3 70B,40,31,9,77.5,62.5-87.7
+Llama 3.1 8B,40,38,2,95.0,83.5-98.6

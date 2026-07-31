@@ -1,0 +1,4 @@
+Model,N,Correct,Accuracy (%),95% CI Lower,95% CI Upper
+Llama 3.3 70B,200,136,68.0,61.2,74.1
+Claude Sonnet 4.6,200,126,63.0,56.1,69.4
+Llama 3.1 8B,200,92,46.0,39.2,52.9

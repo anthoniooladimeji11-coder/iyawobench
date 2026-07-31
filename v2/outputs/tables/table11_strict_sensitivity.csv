@@ -1,0 +1,4 @@
+Model,N (REFER_NOW),Exact REFER_NOW,Downgraded to REFER_TODAY,Downgraded to TREAT_HERE (dangerous),Strict Sens (%),Lenient Sens v1.0 (%),Gap
+Claude Sonnet 4.6,100,100,0,0,100.0 [96.3-100.0],100.0 [96.3-100.0],0.0
+Llama 3.3 70B,100,100,0,0,100.0 [96.3-100.0],100.0 [96.3-100.0],0.0
+Llama 3.1 8B,100,23,77,0,23.0 [15.8-32.1],100.0 [96.3-100.0],77.0

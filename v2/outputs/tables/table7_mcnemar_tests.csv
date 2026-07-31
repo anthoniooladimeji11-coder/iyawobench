@@ -1,0 +1,4 @@
+m1,m2,"b (m1 wrong, m2 right)","c (m1 right, m2 wrong)",p-value
+Claude Sonnet 4.6,Llama 3.3 70B,15,5,0.0414
+Claude Sonnet 4.6,Llama 3.1 8B,48,82,0.0038
+Llama 3.3 70B,Llama 3.1 8B,38,82,0.0001
